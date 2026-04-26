@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gaokao Exam Generator"
+  short_description: "Create Gaokao-style exam and answer-sheet PDFs"
+  default_prompt: "Collect exam requirements, build a config, then generate the exam and answer-sheet PDFs."

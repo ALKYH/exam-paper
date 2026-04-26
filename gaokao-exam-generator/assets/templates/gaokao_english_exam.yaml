@@ -1,0 +1,103 @@
+paper:
+  title: 2026年普通高等学校招生全国统一考试模拟卷
+  subject: 英语
+  subtitle: 新高考英语卷风格示例
+  year: "2026"
+  region: 新高考卷风格
+  layout_profile: english
+  security_label: 绝密★启用前
+  paper_type: A
+  paper_pages: 4
+  total_score: 150
+  duration_minutes: 120
+  fonts:
+    title: simhei.ttf
+    body: simsun.ttc
+    emphasis: simhei.ttf
+    english: times.ttf
+  ai_guidance:
+    target_style: 参考新高考英语试卷和标准化答题卡样式
+    difficulty: 高考模拟
+    generation_rules:
+      - 听力和阅读选择题必须给出唯一正确选项。
+      - 语法填空题需要给出标准答案，并在 explanation 中说明词形变化。
+      - 写作题建议提供参考要点和评分标准。
+  candidate_fields:
+    - 姓名
+    - 准考证号
+    - 考场号
+    - 座位号
+  notices:
+    - 答题前，考生务必将姓名、准考证号、考场号和座位号填写在指定位置。
+    - 选择题请使用 2B 铅笔填涂，非选择题请使用黑色签字笔作答。
+    - 写作题须写在答题卡指定区域内，超出区域的答案无效。
+    - 考试结束后，将试卷和答题卡一并交回。
+  answer_sheet:
+    page_size: A3_LANDSCAPE
+    template: gaokao_2024
+    sheet_exam_title: 2026年普通高等学校招生全国统一考试模拟卷
+    sheet_title: 英语答题卡
+    objective_columns: 5
+    objective_groups: 3
+    objective_group_row_gap_mm: 1.0
+    subjective_default_lines: 8
+    subjective_line_gap_mm: 7
+    subjective_style: lines
+    subjective_group_same_type: true
+    essay_grid: false
+    essay_grid_cell_mm: 8
+    essay_grid_row_gap_mm: 1.5
+    essay_full_span: auto
+    hard_question_layout: auto
+    hard_question_count: 1
+    hard_question_extra_height_mm: 8
+    full_column_question_count: 0
+    fill_blank_show_stem: true
+    admission_digits: 10
+    ocr_guide: true
+    scan_color: "#c00072"
+    crop_line: true
+    side_bar: true
+    top_code_blocks: true
+  answer_key:
+    include_explanations: true
+    include_rubric: true
+
+sections:
+  - title: 第一部分 听力
+    instruction: 本部分共 20 小题，每小题 1.5 分。每段材料读两遍。
+    question_type: choice
+    score_per_question: 1.5
+    question_count: 20
+    option_labels: [A, B, C]
+    content_hint: 短对话、长对话、独白理解
+
+  - title: 第二部分 阅读理解
+    instruction: 本部分共 20 小题，每小题 2.5 分。阅读短文后从每题所给选项中选出最佳选项。
+    question_type: choice
+    score_per_question: 2.5
+    question_count: 20
+    option_labels: [A, B, C, D]
+    content_hint: 应用文、记叙文、说明文、七选五
+
+  - title: 第三部分 语言运用
+    instruction: 本部分包括完形填空和语法填空。
+    question_type: choice
+    score_per_question: 1
+    question_count: 15
+    option_labels: [A, B, C, D]
+    content_hint: 完形填空
+
+  - title: 第四部分 语法填空
+    instruction: 阅读下面短文，在空白处填入适当的单词或括号内单词的正确形式。
+    question_type: fill_blank
+    score_per_question: 1.5
+    question_count: 10
+    content_hint: 词形变化、语篇衔接、语法填空
+
+  - title: 第五部分 写作
+    instruction: 根据提示完成应用文写作和读后续写。
+    question_type: essay
+    score_per_question: 20
+    question_count: 2
+    content_hint: 应用文写作、读后续写

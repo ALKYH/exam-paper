@@ -1,0 +1,94 @@
+paper:
+  title: 2026年普通高等学校招生全国统一考试模拟卷
+  subject: 语文
+  subtitle: 新高考语文卷风格示例
+  year: "2026"
+  region: 新高考卷风格
+  layout_profile: chinese
+  security_label: 绝密★启用前
+  paper_type: A
+  paper_pages: 4
+  total_score: 150
+  duration_minutes: 150
+  fonts:
+    title: simhei.ttf
+    body: simsun.ttc
+    emphasis: simhei.ttf
+    english: times.ttf
+  ai_guidance:
+    target_style: 参考新高考语文试卷和标准化答题卡样式
+    difficulty: 高考模拟
+    generation_rules:
+      - 阅读材料先给文本，再给题目。
+      - 作文题使用 essay 类型，并补充立意提示与评分参考。
+      - 主观题建议填写 explanation 和 scoring_rubric。
+  candidate_fields:
+    - 姓名
+    - 准考证号
+    - 考场号
+    - 座位号
+  notices:
+    - 答题前，考生务必将姓名、准考证号、考场号和座位号填写在指定位置。
+    - 选择题请使用 2B 铅笔填涂，非选择题请使用黑色签字笔作答。
+    - 作文请写在答题卡作文方格内，超出答题区域的内容无效。
+    - 考试结束后，将试卷和答题卡一并交回。
+  answer_sheet:
+    page_size: A3_LANDSCAPE
+    template: gaokao_2024
+    sheet_exam_title: 2026年普通高等学校招生全国统一考试模拟卷
+    sheet_title: 语文答题卡
+    objective_columns: 5
+    objective_groups: 3
+    objective_group_row_gap_mm: 1.0
+    subjective_default_lines: 12
+    subjective_line_gap_mm: 8
+    subjective_style: traditional
+    subjective_group_same_type: true
+    essay_grid: true
+    essay_grid_cell_mm: 8
+    essay_grid_row_gap_mm: 1.5
+    essay_full_span: true
+    hard_question_layout: auto
+    hard_question_count: 1
+    hard_question_extra_height_mm: 10
+    full_column_question_count: 1
+    fill_blank_show_stem: true
+    admission_digits: 10
+    ocr_guide: true
+    scan_color: "#c00072"
+    crop_line: true
+    side_bar: true
+    top_code_blocks: true
+  answer_key:
+    include_explanations: true
+    include_rubric: true
+
+sections:
+  - title: 一、现代文阅读
+    instruction: 阅读下面的文字，完成 1-8 题。选择题请在答题卡上填涂。
+    question_type: choice
+    score_per_question: 3
+    question_count: 8
+    option_labels: [A, B, C, D]
+    content_hint: 信息类文本阅读、文学类文本阅读
+
+  - title: 二、古代诗文阅读
+    instruction: 阅读下面的文言文和古代诗歌，完成相关题目。
+    question_type: short_answer
+    score_per_question: 7
+    question_count: 6
+    content_hint: 文言文断句、词义理解、诗歌鉴赏、名篇名句默写
+
+  - title: 三、语言文字运用
+    instruction: 阅读下面的文字，完成语言表达和语段修改题。
+    question_type: fill_blank
+    score_per_question: 4
+    question_count: 6
+    content_hint: 成语辨析、病句修改、语句衔接、压缩概括
+
+  - title: 四、写作
+    instruction: 阅读下面的材料，根据要求写作。
+    question_type: essay
+    score_per_question: 60
+    question_count: 1
+    content_hint: 材料作文

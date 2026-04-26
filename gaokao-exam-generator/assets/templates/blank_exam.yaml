@@ -1,0 +1,147 @@
+paper:
+  title: 2026年普通高等学校招生全国统一考试模拟卷
+  subject: 数学
+  subtitle: 自定义组卷空白模板
+  year: "2026"
+  region: 全国卷风格
+  layout_profile: math
+  security_label: 绝密★启用前
+  paper_type: A
+  paper_pages: 4
+  total_score: 150
+  duration_minutes: 120
+  fonts:
+    title: simhei.ttf
+    body: simsun.ttc
+    emphasis: simhei.ttf
+    english: times.ttf
+  ai_guidance:
+    target_style: 参考高考数学试卷与标准化答题卡样式
+    difficulty: 中等
+    generation_rules:
+      - 每道题应提供 answer，主观题建议补充 explanation 和 scoring_rubric。
+      - 涉及图形、表格或函数图像时，优先使用 visuals 结构化描述。
+      - 公式统一使用受限 mathtext 写法，如 $\frac{1}{2}$、$\sqrt{2}$、$\leq$。
+      - 不要使用 \begin{aligned}、\newcommand、\left...\right 等完整 LaTeX 排版写法。
+  candidate_fields:
+    - 姓名
+    - 准考证号
+    - 考场号
+    - 座位号
+  notices:
+    - 答题前，考生务必将姓名、准考证号、考场号和座位号填写在指定位置。
+    - 选择题请使用 2B 铅笔填涂，非选择题请使用黑色签字笔作答。
+    - 请在答题卡对应区域内作答，超出区域的答案无效。
+  answer_sheet:
+    page_size: A3_LANDSCAPE
+    template: gaokao_2024
+    sheet_exam_title: 2026年普通高等学校招生全国统一考试模拟卷
+    sheet_title: 数学答题卡
+    objective_columns: 4
+    objective_groups: 3
+    objective_group_row_gap_mm: 1.0
+    subjective_default_lines: 10
+    subjective_line_gap_mm: 8
+    subjective_style: traditional
+    subjective_group_same_type: true
+    essay_grid: false
+    essay_grid_cell_mm: 8
+    essay_grid_row_gap_mm: 1.5
+    essay_full_span: auto
+    hard_question_layout: auto
+    hard_question_count: 2
+    hard_question_extra_height_mm: 12
+    full_column_question_count: 1
+    fill_blank_show_stem: false
+    admission_digits: 10
+    ocr_guide: true
+    scan_color: "#c00072"
+    crop_line: true
+    side_bar: true
+    top_code_blocks: true
+  answer_key:
+    include_explanations: true
+    include_rubric: true
+
+sections:
+  - title: 一、单项选择题
+    instruction: 本题共 8 小题，每小题 5 分。在每小题给出的四个选项中，只有一项符合题目要求。
+    question_type: choice
+    score_per_question: 5
+    option_labels: [A, B, C, D]
+    question_count: 8
+    content_hint: 集合、函数、数列、解析几何、立体几何、概率统计
+
+  - title: 二、多项选择题
+    instruction: 本题共 4 小题，每小题 5 分。全部选对得 5 分，部分选对得部分分，有选错得 0 分。
+    question_type: multiple_choice
+    score_per_question: 5
+    option_labels: [A, B, C, D]
+    question_count: 4
+    content_hint: 函数性质、图形关系、统计概率、综合判断
+
+  - title: 三、填空题
+    instruction: 本题共 4 小题，每小题 5 分。
+    question_type: fill_blank
+    score_per_question: 5
+    question_count: 4
+    content_hint: 数列、三角、圆锥曲线、组合计数
+
+  - title: 四、解答题
+    instruction: 本题共 6 小题。解答应写出必要的文字说明、证明过程或演算步骤。
+    question_type: short_answer
+    score_per_question: 12
+    questions:
+      - stem: 示例占位：请在这里替换解答题第 1 题题干。
+        score: 10
+        answer_lines: 8
+        subquestions:
+          - 示例小问（1）
+          - 示例小问（2）
+        answer:
+          - 示例答案（1）
+          - 示例答案（2）
+        explanation: 示例解析。建议将中文说明写在公式外，公式只保留符号表达式。
+        scoring_rubric:
+          - 关键步骤分
+          - 结果分
+      - stem: 待补充：请在这里完善第 2 题题干。
+        score: 12
+        answer_lines: 10
+        answer: 待补充：参考答案
+        explanation: 待补充：解析说明
+        scoring_rubric:
+          - 关键步骤分
+          - 结果分
+      - stem: 待补充：请在这里完善第 3 题题干。
+        score: 12
+        answer_lines: 10
+        answer: 待补充：参考答案
+        explanation: 待补充：解析说明
+        scoring_rubric:
+          - 关键步骤分
+          - 结果分
+      - stem: 待补充：请在这里完善第 4 题题干。
+        score: 12
+        answer_lines: 10
+        answer: 待补充：参考答案
+        explanation: 待补充：解析说明
+        scoring_rubric:
+          - 关键步骤分
+          - 结果分
+      - stem: 待补充：请在这里完善第 5 题题干。
+        score: 12
+        answer_lines: 10
+        answer: 待补充：参考答案
+        explanation: 待补充：解析说明
+        scoring_rubric:
+          - 关键步骤分
+          - 结果分
+      - stem: 待补充：请在这里完善第 6 题题干。
+        score: 12
+        answer_lines: 12
+        answer: 待补充：参考答案
+        explanation: 待补充：解析说明
+        scoring_rubric:
+          - 关键步骤分
+          - 结果分
